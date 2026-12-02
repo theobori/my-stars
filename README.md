@@ -10,7 +10,6 @@
 - [C](#c)
 - [C#](#c#)
 - [C++](#c++)
-- [CSS](#css)
 - [Dockerfile](#dockerfile)
 - [Emacs Lisp](#emacs-lisp)
 - [Fluent](#fluent)
@@ -116,10 +115,6 @@
 - [aseprite/aseprite](https://github.com/aseprite/aseprite) - Animated sprite editor & pixel art tool (Windows, macOS, Linux)
 - [peterheinrich/InternetOverSpaghetti](https://github.com/peterheinrich/InternetOverSpaghetti) - Transmitting IP packages over a pair of spaghetti thus demonstrating how media independent IP really is.
 - [mmatyas/supermariowar](https://github.com/mmatyas/supermariowar) - A fan-made multiplayer Super Mario Bros. style deathmatch game
-
-## CSS 
-
-- [Antiz96/Linux-Desktop](https://github.com/Antiz96/Linux-Desktop) - Linux desktops installations, configurations and customizations/preferences (with config/dotfiles).
 
 ## Dockerfile 
 
@@ -392,6 +387,7 @@
 - [hundredrabbits/thebook](https://github.com/hundredrabbits/thebook) - north pacific logbook
 - [miguilimzero/teeworlds-mods](https://github.com/miguilimzero/teeworlds-mods) - Repository containg the compiling scripts, binaries and maps of multiple Teeworlds mods.
 - [PatrickF1/fzf.fish](https://github.com/PatrickF1/fzf.fish) - 🔍🐟 Fzf plugin for Fish
+- [Antiz96/Linux-Desktop](https://github.com/Antiz96/Linux-Desktop) - Linux desktops installations, configurations and customizations/preferences (with config/dotfiles).
 - [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) - A pure Unix shell script ACME client for SSL / TLS certificate automation
 - [bcliang/docker-libgourou](https://github.com/bcliang/docker-libgourou) - dockerized version of libgourou (free implementation of Adobe's ADEPT protocol used to manage DRM in ePub/PDF files). ACSM, Adobe Digital Editions, WINE-free
 - [nextcloud/docker](https://github.com/nextcloud/docker) - A community maintained docker micro-image for deploying Nextcloud on container platforms
