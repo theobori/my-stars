@@ -254,7 +254,7 @@
 - [BlaiZephyr/nix-dotfiles](https://github.com/BlaiZephyr/nix-dotfiles) - ❄️-dotfiles codeberg was fun boys, but we gitting now.
 - [nix-community/srvos](https://github.com/nix-community/srvos) - NixOS profiles for servers [maintainer=@numtide]
 - [nix-community/plasma-manager](https://github.com/nix-community/plasma-manager) - Manage KDE Plasma with Home Manager [maintainer=@HeitorAugustoLN]
-- [4evy/nixcord](https://github.com/4evy/nixcord) - One Nix config for Discord mods, themes, and clients.
+- [4evy/nixcord](https://github.com/4evy/nixcord) - One Nix config for all of your Discord clients, mods, plugins, and themes.
 - [numtide/flake-utils](https://github.com/numtide/flake-utils) - Pure Nix flake utility functions [maintainer=@zimbatm]
 - [theobori/nixos-configuration](https://github.com/theobori/nixos-configuration) - My NixOS configuration
 - [nix-community/robotnix](https://github.com/nix-community/robotnix) - Build Android (AOSP) using Nix
